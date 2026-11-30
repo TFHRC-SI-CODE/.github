@@ -8,7 +8,7 @@ A collaborative space for advancing the responsible and practical use of SI-enha
 
 The CODE brings together FHWA, State and local transportation agencies, researchers, academia, industry, and other transportation stakeholders to share knowledge, tools, code, data, and lessons learned. Our goal is to move SI research and innovation from individual projects into reusable, practical solutions that can benefit the broader transportation community.
 
-Please see the <a href="https://tfhrc-ai-code.github.io/AI-CODE/" target="_blank" rel="noopener noreferrer">user guide</a>.
+Please see the <a href="https://tfhrc-si-code.github.io/AI-CODE/" target="_blank" rel="noopener noreferrer">user guide</a>.
 
 Learn more about [FHWA's SI Deployment Center of Excellence (COE)](https://highways.dot.gov/ai-coe)
 
